@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/qurio-q-and-a-community-website-with-instant-ai-answers-php-script/sitemap.xml
